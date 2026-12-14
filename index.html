@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeNotes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" class="ghost" aria-label="Show topics">☰</button>
+  <a class="brand" href="#home">Code<span>Notes</span></a>
+  <nav class="tabs">
+    <a href="#c-1" id="tab-c">C</a>
+    <a href="#py-1" id="tab-py">Python</a>
+  </nav>
+  <input id="search" type="search" placeholder="Search all notes (press /)" aria-label="Search notes">
+  <button id="themeBtn" class="ghost">Dark / Light</button>
+</header>
+<div class="shell">
+  <aside id="sidebar">
+    <div class="progress"><span id="progressText"></span><div class="bar"><i id="progressFill"></i></div></div>
+    <ol id="topicList"></ol>
+    <a class="quizlink" id="quizLink" href="#c-quiz">Take the quiz</a>
+  </aside>
+  <main id="content" tabindex="-1"></main>
+</div>
+<script src="notes-c.js"></script>
+<script src="notes-python.js"></script>
+<script src="quiz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
